@@ -1,4 +1,4 @@
-구구단 2, 3 단
+구구단 2, 3단 출력 
 ```
 package helloWorld;
 
