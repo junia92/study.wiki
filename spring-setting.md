@@ -1,3 +1,11 @@
+## 시작
+1. Spring Lagacy project
+2. 아무 이름을 주고 spring MVC Project
+3. 경로 주기
+4. Finish
+
+***
+
 ## 한글화
 * 해당 spring의 web.xml에 복붙
 ```
@@ -22,3 +30,4 @@
 ```
 
 ***
+
